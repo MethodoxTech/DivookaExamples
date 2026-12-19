@@ -7,7 +7,7 @@ This is a publication, not where the examples are written: each publication copi
 | Folder | What | Source |
 |-|-|-|
 | [`Explore/`](Explore) | Divooka Explore's pack: 428 documents in 42 categories | Methodox-Technologies/Divooka_Explore_Examples at `6f68cfd1a6` (2026-12-19) |
-| [`Compute/`](Compute) | Divooka Compute's pack: 80 documents in 14 categories | Methodox-Technologies/Divooka_Compute_Examples at `7374cc7d07` (2026-12-19) |
+| [`Compute/`](Compute) | Divooka Compute's pack: 83 documents in 14 categories | Methodox-Technologies/Divooka_Compute_Examples at `7374cc7d07` (2026-12-19) |
 | [`Pictures/`](Pictures) | Each example's thumbnail and preview as JPEG, for web pages | Made from the packs' PNG pictures |
 | [`manifest.json`](manifest.json) | Every category and example: its file, size and SHA-256, its pictures, and what the document says about itself - title, description, graphs and the libraries it calls | Read from the documents |
 

@@ -42802,6 +42802,72 @@
     {
      "pack": "Compute",
      "category": "Editor Automation",
+     "name": "Grid Layout (C#)",
+     "file": "Editor Automation/GridLayout.cs",
+     "format": "cs",
+     "bytes": 1172,
+     "sha256": "5fe9ca50e0971307f258ec1910f802062820bbf634863263b96659cbbf827eae",
+     "document": {
+      "fileVersion": "",
+      "title": "Grid Layout (C#)",
+      "description": "Lay out the selected nodes in a grid: in the order they read - top to bottom, then left to right - as near square as their count allows, each cell as big as the biggest of them and a gap, from where the selection's top left corner was. Automate Editor, with a document in front and some of its nodes selected. One Ctrl+Z puts them back.",
+      "author": "Methodox Technologies, Inc.",
+      "version": "",
+      "graphs": [],
+      "libraries": [],
+      "references": [],
+      "assets": 0,
+      "gaps": 0,
+      "language": "C#"
+     }
+    },
+    {
+     "pack": "Compute",
+     "category": "Editor Automation",
+     "name": "Grid Layout (Lua)",
+     "file": "Editor Automation/GridLayout.lua",
+     "format": "lua",
+     "bytes": 1212,
+     "sha256": "15d8602d82da57e186a6e1ed5b9ceaa4f79ead24ceb5d195d437eaca0af5847d",
+     "document": {
+      "fileVersion": "",
+      "title": "Grid Layout (Lua)",
+      "description": "Lay out the selected nodes in a grid: in the order they read - top to bottom, then left to right - as near square as their count allows, each cell as big as the biggest of them and a gap, from where the selection's top left corner was. Automate Editor, with a document in front and some of its nodes selected. One Ctrl+Z puts them back.",
+      "author": "Methodox Technologies, Inc.",
+      "version": "",
+      "graphs": [],
+      "libraries": [],
+      "references": [],
+      "assets": 0,
+      "gaps": 0,
+      "language": "Lua"
+     }
+    },
+    {
+     "pack": "Compute",
+     "category": "Editor Automation",
+     "name": "Grid Layout (Python)",
+     "file": "Editor Automation/GridLayout.py",
+     "format": "py",
+     "bytes": 1039,
+     "sha256": "db4aa6fdc2798d6157689060b36565f711a499378cdf6bf691d68d308d8921cd",
+     "document": {
+      "fileVersion": "",
+      "title": "Grid Layout (Python)",
+      "description": "Lay out the selected nodes in a grid: in the order they read - top to bottom, then left to right - as near square as their count allows, each cell as big as the biggest of them and a gap, from where the selection's top left corner was. Automate Editor, with a document in front and some of its nodes selected. One Ctrl+Z puts them back.",
+      "author": "Methodox Technologies, Inc.",
+      "version": "",
+      "graphs": [],
+      "libraries": [],
+      "references": [],
+      "assets": 0,
+      "gaps": 0,
+      "language": "Python"
+     }
+    },
+    {
+     "pack": "Compute",
+     "category": "Editor Automation",
      "name": "Run Folder",
      "file": "Editor Automation/Run Folder.dvb",
      "format": "dvb",
