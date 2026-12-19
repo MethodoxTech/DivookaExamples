@@ -15,13 +15,19 @@ A category is a folder, as New from examples shows it, with a `README.txt` sayin
 
 ## Through the CDN
 
-jsDelivr serves the repository at a tag:
+Each publication is tagged twice. `2026.12.19` is this branch as published. jsDelivr refuses a repository over 50 MB, so what it serves is kept on the [`cdn`](../../tree/cdn) branch, tagged `cdn-2026.12.19`: every document up to 1 MB, the JPEG pictures and the manifest.
 
 ```
-https://cdn.jsdelivr.net/gh/MethodoxTech/DivookaExamples@2026.12.19/Explore/Basics/Hello%20World.dvk
+https://cdn.jsdelivr.net/gh/MethodoxTech/DivookaExamples@cdn-2026.12.19/Explore/Basics/Hello%20World.dvk
 ```
 
-jsDelivr serves no file over 20 MB, so the 2 documents larger than that are kept on the [`large-files`](../../tree/large-files) branch, at the same paths, and read from `raw.githubusercontent.com`: `Explore/Visual Novel/A Match for the Matchmaker.dvk` (25 MB), `Explore/Visual Novel/The Red Thread.dvk` (46 MB).
+The 17 documents over 1 MB are read from GitHub at the tag instead, which serves them to a web page as well:
+
+```
+https://raw.githubusercontent.com/MethodoxTech/DivookaExamples/2026.12.19/Explore/Procedural%20Terrains/Badlands.dvb
+```
+
+`manifest.json` marks each of them `raw`.
 
 ## Using them
 
