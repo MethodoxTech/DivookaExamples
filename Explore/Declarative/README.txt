@@ -1,0 +1,1 @@
+Graphs that describe a thing rather than a sequence of steps. A Components graph defines an object by what it assembles: each node named in Properties becomes one of the object's fields, and making the object runs the graph.

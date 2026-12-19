@@ -1,0 +1,1 @@
+Python code used as nodes: a script beside the document, whose functions become nodes; a module of Python's standard library, declared by its name; and pandas, whose DataFrames are Tables in the graph.

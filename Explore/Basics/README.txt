@@ -1,0 +1,1 @@
+Start here: values and nodes; arrays, lists, dictionaries and sets; functions passed around as values; Events and Flows graphs with their own functions and routines; notes and drawings on the canvas; and programs that read what you type.

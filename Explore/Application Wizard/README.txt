@@ -1,0 +1,1 @@
+The Application Wizard's own templates, Greeter and Sales Report, from which the wizard makes your document. They are not listed among the examples: open them through the Application Wizard row above the categories.

@@ -1,0 +1,1 @@
+Tables, from raw data to a report: clean, group, join and reshape them, query them with SQL, and write them out as spreadsheets and databases. The sample datasets come out the same on every run, and five case studies take data all the way to a written report.

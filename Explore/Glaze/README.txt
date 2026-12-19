@@ -1,0 +1,1 @@
+Glaze is a framework for interactive 2D programs such as games and simulations: a frame loop, sprites, keyboard and mouse input, sound and seeded random numbers. Highlights include Sky Hopper, written three ways from a bare game to a finished one with menus and sound, and Match 2 (连连看), a complete tile-matching game in one document.

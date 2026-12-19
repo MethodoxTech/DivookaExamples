@@ -1,0 +1,1 @@
+A course in classic algorithms and data structures, written entirely as graphs: sorting, searching, recursion, dynamic programming, graph traversal, hash tables, heaps, trees and queues. Each document's Main builds an input, calls the algorithm and prints an answer you can check against the textbook.

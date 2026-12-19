@@ -1,0 +1,1 @@
+Six complete parametric models, such as a superformula tower and a shelf for laser cutting, built from ordinary OpenWeed nodes. Each comes as a Flows graph and as a Routine, with every formula and modeling stage left editable.

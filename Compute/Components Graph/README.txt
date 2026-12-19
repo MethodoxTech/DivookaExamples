@@ -1,0 +1,1 @@
+Objects built by drawing them: a Components graph assembles a value from its parts, here HTML pages and small forms. What each part has beyond its pins, its events included, is set in Properties. Run an example to write and print its page, or to show its form until you close it.

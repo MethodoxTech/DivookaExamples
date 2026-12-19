@@ -1,0 +1,1 @@
+Functions and Routines that run on the graphics card once for every element of their data, all at the same time: pictures, fields and lists computed in parallel, from a feathered height band to a Julia set and a market simulated five thousand times. A machine with no GPU runs them on the processor.

@@ -1,0 +1,1 @@
+Scripts and documents that work on the editor itself. Automate Editor runs a C#, Lua or Python script, or a document of Editor Automation nodes, on the documents you have open, and the whole change is one step that one Ctrl+Z takes back.

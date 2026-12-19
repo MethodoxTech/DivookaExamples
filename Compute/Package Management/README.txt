@@ -1,0 +1,1 @@
+Code from outside the document, used as nodes: a NuGet package, a DLL, a C# script and another Divooka document, each declared under References. The three that read a file beside the document come with it, and Open a copy makes a folder for the copy and its files.

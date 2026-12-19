@@ -1,0 +1,1 @@
+Animation made with nodes: timelines that say how a value changes over time, scenes of shapes and words moved by clips, a program that draws one frame after another, and the film saved as a video or a GIF. Select a node to play what it makes in the Active Preview.

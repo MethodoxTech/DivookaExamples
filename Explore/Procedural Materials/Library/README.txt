@@ -1,0 +1,1 @@
+Finished procedural materials, from brick and stone to car paint, stained glass and a beetle's iridescent shell. Each is a Function with settings and two presets, so it is one node: change a setting and run again, double-click it to see its whole graph, or reference the document to use the material in your own.

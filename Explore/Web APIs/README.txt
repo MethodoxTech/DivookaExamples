@@ -1,0 +1,1 @@
+Calling web APIs as an API client such as Postman does: a request made of parts - headers, query parameters, credentials, a body - and the whole response read whatever its status; sessions that keep cookies; requests read from cURL and written as code; and a small REST API over SQLite, served by its own document and checked with the API Tests nodes.
