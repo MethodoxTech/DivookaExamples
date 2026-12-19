@@ -1,0 +1,1 @@
+3D models built as graphs: solids combined and placed, shapes grown by rules, and exact CAD parts. Most come twice, as a Flows graph and as a step-by-step Routine. Change a number and the model follows.

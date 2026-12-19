@@ -1,0 +1,1 @@
+Things that move by rules rather than keyframes: cloth, rigid bodies and moons, and smoke, fire, liquid and seas simulated on the graphics card. Select a moment to see it in the Active Preview, or play a whole run; the real-time examples need a graphics card with Vulkan.

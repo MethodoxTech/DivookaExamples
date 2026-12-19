@@ -1,0 +1,1 @@
+Sound as data, with the Audio Processing nodes: make tones, noise and melodies, filter, mix and measure them, draw them as waveforms and spectrograms, speak and recognize words, and save and load audio files. Select a node that makes a clip to hear it in the Properties panel.

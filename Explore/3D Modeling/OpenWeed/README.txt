@@ -1,0 +1,1 @@
+OpenWeed brings parametric design to Divooka: number series, curves, surfaces, solids, meshes and cloth simulation as nodes. Each study comes as a Flows graph and as a Routine; change a count, an amplitude or a twist and watch the form follow.

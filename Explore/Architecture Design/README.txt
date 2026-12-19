@@ -1,0 +1,1 @@
+Buildings designed step by step: a house grown from one corner point into walls, a door and a roof, and a small house drawn as an architect draws one, with walls, windows, a slab and a roof from the Building Elements toolbox. Watch each step in the Active Preview. Each study comes as a Flows graph and as a Routine that returns the building.

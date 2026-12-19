@@ -1,0 +1,1 @@
+Whole programs: one that takes command-line arguments, defines its own type and prints exact fractions, one that runs a routine on every processor core at once, and one whose plug-ins are documents in a folder.

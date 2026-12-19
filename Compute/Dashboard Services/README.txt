@@ -1,0 +1,1 @@
+Divooka Notebooks: documents that are web pages. Build lays out pages of inputs, and each input's function returns text, a table or a chart, computed by the document for each visitor. Run one to open it in the browser, or host it on the network with dvn.

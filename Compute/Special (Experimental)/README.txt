@@ -1,0 +1,1 @@
+Graph kinds still finding their place: a state machine that runs a traffic light through its states and guarded transitions, a floor plan of three rooms drawn as circles and arrows, and a workflow that records an expense claim, asks a manager to approve it and pays it, keeping its place while it waits for the answer.

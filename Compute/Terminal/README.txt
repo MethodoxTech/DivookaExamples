@@ -1,0 +1,1 @@
+Programs whose console is a full-screen terminal, drawn with the Terminal Screen nodes: text, boxes, colors and pixels two to a character cell. Only what changed since the last frame is redrawn, and Read Key takes the keys between frames. Terminal Demo animates plasma, metaballs, a tunnel and reaction-diffusion many times a second.

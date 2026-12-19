@@ -1,0 +1,148 @@
+{
+  "categories": {
+    "Android": {
+      "name": {
+        "Chinese": "Android"
+      },
+      "description": {
+        "Chinese": "使用所在手机的程序，用 Android 工具箱的节点：对话框、传感器、振动、声音、通知、相机、文件和位置，还有水平仪、待办列表等小应用。运行它们需要一部打开了 USB 调试并已连接的 Android 手机，并在“运行”左侧选中它；发布为 Android 应用后，每个都成为一个独立的应用。"
+      }
+    },
+    "Audio": {
+      "name": {
+        "Chinese": "音频"
+      },
+      "description": {
+        "Chinese": "“转写录音”写下录音中所说的内容、每一部分开始的时间，以及它的字幕。"
+      }
+    },
+    "Components Graph": {
+      "name": {
+        "Chinese": "组件图"
+      },
+      "description": {
+        "Chinese": "通过绘制来构建对象：组件图由各个部分装配出一个值，这里是 HTML 网页和小表单。每个部分在引脚之外的设置，包括它的事件，都在“属性”中设置。运行示例，就会写出并打印它的网页，或显示它的表单直到你关闭它。"
+      }
+    },
+    "Computational Algorithms": {
+      "name": {
+        "Chinese": "计算算法"
+      },
+      "description": {
+        "Chinese": "一门经典算法与数据结构的课程，完全用图写成：排序、搜索、递归、动态规划、图遍历、哈希表、堆、树和队列。每个文档的 Main 构造输入、调用算法，并打印一个可以对照教科书检查的答案。"
+      }
+    },
+    "Dashboard Services": {
+      "name": {
+        "Chinese": "仪表板服务"
+      },
+      "description": {
+        "Chinese": "元编程笔记本：本身就是网页的文档。Build 排出一页页输入，每个输入的函数返回文本、表格或图表，由文档为每位访问者计算。运行一个即可在浏览器中打开，或用 dvn 在网络上托管它。"
+      }
+    },
+    "Divooka Programs": {
+      "name": {
+        "Chinese": "元编程程序"
+      },
+      "description": {
+        "Chinese": "完整的程序：一个接收命令行参数、定义自己的类型并打印精确分数；一个同时在所有处理器核心上运行例程；还有一个以文件夹中的文档作为插件。"
+      }
+    },
+    "Editor Automation": {
+      "name": {
+        "Chinese": "编辑器自动化"
+      },
+      "description": {
+        "Chinese": "作用于编辑器本身的脚本和文档。“编辑器自动化”在你打开的文档上运行一个 C#、Lua 或 Python 脚本，或一个由“编辑器自动化”节点组成的文档，所做的全部修改是一步操作，按一次 Ctrl+Z 就能撤销。"
+      }
+    },
+    "Fantasy Planet Painter": {
+      "name": {
+        "Chinese": "奇幻星球画家"
+      },
+      "description": {
+        "Chinese": "把奇幻星球画家的库当作 C# 使用：工具箱的节点就是它的公共方法，因此文档旁边的 C# 脚本可以在循环中生成、塑造并考察一个世界，而脚本的方法同样成为节点。"
+      }
+    },
+    "GPU Kernels": {
+      "name": {
+        "Chinese": "GPU 核函数"
+      },
+      "description": {
+        "Chinese": "在显卡上为数据的每个元素各运行一次、所有元素同时计算的函数和例程：并行计算的图片、标量场和列表，从羽化的高度带到朱利亚集合，再到模拟五千次的市场。在没有 GPU 的机器上，它们在处理器上运行。"
+      }
+    },
+    "Package Management": {
+      "name": {
+        "Chinese": "软件包管理"
+      },
+      "description": {
+        "Chinese": "把文档之外的代码当作节点使用：一个 NuGet 软件包、一个 DLL、一个 C# 脚本和另一个元编程文档，各自在“引用”下声明。其中三个会读取文档旁边的文件，它们随示例一起提供；“打开副本”会新建一个文件夹，存放副本及其文件。"
+      }
+    },
+    "Procedural Materials": {
+      "name": {
+        "Chinese": "程序化材质"
+      },
+      "description": {
+        "Chinese": "“场景中的库材质”就是这样一个文档：它引用材质库中的四个文档（放在它旁边），把它们的材质和预设当作节点，用在它渲染的场景中的形状上。"
+      }
+    },
+    "Python": {
+      "name": {
+        "Chinese": "Python"
+      },
+      "description": {
+        "Chinese": "把 Python 代码当作节点使用：一个放在文档旁边、其函数会成为节点的脚本；一个按名称声明的 Python 标准库模块；还有 pandas，它的 DataFrame 在图中就是表格。"
+      }
+    },
+    "Special (Experimental)": {
+      "name": {
+        "Chinese": "特殊（实验性）"
+      },
+      "description": {
+        "Chinese": "仍在探索中的图种类：一个通过状态和受条件守卫的转换运行交通灯的状态机，一个以圆和箭头绘制的三个房间的平面图，以及一个工作流：它记录一笔报销、请经理批准，然后付款，等待答复期间会保留它的位置。"
+      }
+    },
+    "Terminal": {
+      "name": {
+        "Chinese": "终端"
+      },
+      "description": {
+        "Chinese": "控制台为全屏终端的程序，用“终端屏幕”节点绘制：文字、方框、颜色，以及每个字符单元格两个像素。每帧只重绘自上一帧以来变化的部分，并在帧与帧之间用“读取按键”读取按键。终端演示每秒多次地绘制等离子、元球、隧道和反应扩散动画。"
+      }
+    }
+  },
+  "scripts": {
+    "Editor Automation/GridLayout.cs": {
+      "name": {
+        "English": "Grid Layout",
+        "Chinese": "网格布局"
+      },
+      "description": {
+        "English": "Lays the selected nodes out in a grid, with an editor script in C#. The nodes keep their reading order, top to bottom and then left to right. The grid is as near square as their count allows, and each cell is as big as the biggest node. Select two or more nodes in a document (Ctrl+A selects them all), then open this script and press Automate Editor on its toolbar. The whole layout is one step: one Ctrl+Z puts every node back.",
+        "Chinese": "用一个 C# 编辑器脚本把选中的节点排成网格。节点保持阅读的顺序：从上到下，再从左到右。网格排得尽量接近正方形，每个格子和其中最大的节点一样大。在文档中选中两个或更多节点（按 Ctrl+A 全选），然后打开这个脚本，在它的工具栏上按“编辑器自动化”。整个布局是一步操作：按一次 Ctrl+Z 就能把所有节点放回原处。"
+      }
+    },
+    "Editor Automation/GridLayout.lua": {
+      "name": {
+        "English": "Grid Layout",
+        "Chinese": "网格布局"
+      },
+      "description": {
+        "English": "Lays the selected nodes out in a grid, with the same editor script in Lua. The nodes keep their reading order, top to bottom and then left to right. The grid is as near square as their count allows, and each cell is as big as the biggest node. Select two or more nodes in a document (Ctrl+A selects them all), then open this script and press Automate Editor on its toolbar. The whole layout is one step: one Ctrl+Z puts every node back.",
+        "Chinese": "用同一个编辑器脚本的 Lua 版本把选中的节点排成网格。节点保持阅读的顺序：从上到下，再从左到右。网格排得尽量接近正方形，每个格子和其中最大的节点一样大。在文档中选中两个或更多节点（按 Ctrl+A 全选），然后打开这个脚本，在它的工具栏上按“编辑器自动化”。整个布局是一步操作：按一次 Ctrl+Z 就能把所有节点放回原处。"
+      }
+    },
+    "Editor Automation/GridLayout.py": {
+      "name": {
+        "English": "Grid Layout",
+        "Chinese": "网格布局"
+      },
+      "description": {
+        "English": "Lays the selected nodes out in a grid, with the same editor script in Python. The nodes keep their reading order, top to bottom and then left to right. The grid is as near square as their count allows, and each cell is as big as the biggest node. Select two or more nodes in a document (Ctrl+A selects them all), then open this script and press Automate Editor on its toolbar. The whole layout is one step: one Ctrl+Z puts every node back.",
+        "Chinese": "用同一个编辑器脚本的 Python 版本把选中的节点排成网格。节点保持阅读的顺序：从上到下，再从左到右。网格排得尽量接近正方形，每个格子和其中最大的节点一样大。在文档中选中两个或更多节点（按 Ctrl+A 全选），然后打开这个脚本，在它的工具栏上按“编辑器自动化”。整个布局是一步操作：按一次 Ctrl+Z 就能把所有节点放回原处。"
+      }
+    }
+  }
+}

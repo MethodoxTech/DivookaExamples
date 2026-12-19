@@ -1,0 +1,1 @@
+Prolog in Divooka: facts and rules written down, or read from a table, and questions answered by working out what follows from them - a family tree, a map to color, a table asked questions a line at a time.

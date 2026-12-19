@@ -1,0 +1,1 @@
+Applications with windows and buttons: a desk calculator built two ways, a drawing tool whose interface is drawn again every frame, and a phonics reading app that splits words into letter groups and says them.

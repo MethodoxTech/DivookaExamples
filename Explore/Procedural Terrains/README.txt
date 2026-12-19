@@ -1,0 +1,1 @@
+Terrain from noise or real survey data: heightmaps, erosion, coloring and texturing by the land's shape, shadow and visibility maps, and whole landscapes with materials, water and trees, rendered or saved as images and meshes.

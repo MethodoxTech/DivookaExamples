@@ -1,0 +1,1 @@
+Library Materials In A Scene is one such document: it references four documents of the material library, kept beside it, and uses their materials and presets as nodes on the shapes of a scene it renders.

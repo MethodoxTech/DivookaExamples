@@ -1,0 +1,1 @@
+Textures and PBR materials made by rules rather than painted, as Substance Designer makes them. A numbered course runs from a first noise to a material exported for a game engine; later lessons texture a model, use materials in a 3D scene, and turn a material into one node with settings and presets that other documents can use.

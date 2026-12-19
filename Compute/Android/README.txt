@@ -1,0 +1,1 @@
+Programs that use the phone they run on, with the Android toolbox's nodes: dialogs, sensors, vibration, sound, notifications, the camera, files and location, and small apps such as a spirit level and a to-do list. They need an Android phone connected with USB debugging on and chosen left of Run; published for Android, each becomes a separate app.

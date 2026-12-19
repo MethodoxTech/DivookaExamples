@@ -1,0 +1,1 @@
+Whole planets, with the toolbox Fantasy Planet Painter brings to Divooka: make worlds from noise, paint or a recipe, shape them, move their seas, and render them as maps, globes, videos and landscapes. Earth World is the Earth as NOAA measured it, and Save World writes a world the painter can open.

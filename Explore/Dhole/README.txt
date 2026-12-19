@@ -1,0 +1,1 @@
+Charts and diagrams written as text with Dhole: flowcharts, sequence, state and class diagrams, mind maps, timelines, Gantt charts and many kinds of chart. Run an example and select Draw Dhole to see the picture, then edit the text and run again. Write Dhole keeps its text on the node, in a card that redraws the picture as you type.
